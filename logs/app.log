@@ -11,4 +11,175 @@
 2024-12-03T09:50:37.051+03:00  INFO 85858 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2024-12-03T09:50:37.053+03:00  INFO 85858 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
 2024-12-03T09:50:37.070+03:00  INFO 85858 --- [http-nio-8080-exec-2] com.example.HelloWorldController         : Hello World endpoint was called
-2024-12-03T09:58:52.356+03:00  INFO 85858 --- [http-nio-8080-exec-4] com.example.HelloWorldController         : Hello World endpoint was called
+2024-12-03T09:58:52.356+03:00  INFO 85858 --- [http-nio-8080-exec-4] com.example.HelloWorldController         : Hello World endpoint was called2025-05-26T03:41:47.949Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T03:41:47.954Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T03:41:49.994Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T03:41:50.016Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T03:41:50.018Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T03:41:50.215Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T03:41:50.216Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2149 ms
+2025-05-26T03:41:51.228Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T03:41:51.334Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.347 seconds (process running for 5.555)
+2025-05-26T04:03:51.706Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:03:51.712Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:03:53.716Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:03:53.744Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:03:53.745Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:03:53.938Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:03:53.939Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2118 ms
+2025-05-26T04:03:54.827Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:03:54.885Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.037 seconds (process running for 5.104)
+2025-05-26T04:14:26.133Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:14:26.140Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:14:27.983Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:14:28.012Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:14:28.013Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:14:28.204Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:14:28.206Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1958 ms
+2025-05-26T04:14:29.089Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:14:29.141Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.898 seconds (process running for 4.8)
+2025-05-26T04:16:31.279Z  INFO 1 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-26T04:16:31.280Z  INFO 1 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-26T04:16:31.282Z  INFO 1 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-26T04:16:31.318Z  INFO 1 --- [http-nio-8080-exec-1] com.example.HelloWorldController         : Hello World endpoint was called
+2025-05-26T04:16:32.210Z  INFO 1 --- [http-nio-8080-exec-3] com.example.HelloWorldController         : Hello World endpoint was called
+2025-05-26T04:20:22.179Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:20:22.185Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:20:23.942Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:20:23.966Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:20:23.967Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:20:24.133Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:20:24.135Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1846 ms
+2025-05-26T04:20:25.048Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:20:25.092Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.781 seconds (process running for 4.683)
+2025-05-26T04:24:45.798Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:24:45.804Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:24:47.669Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:24:47.692Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:24:47.694Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:24:47.868Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:24:47.872Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1967 ms
+2025-05-26T04:24:48.777Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:24:48.817Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.883 seconds (process running for 4.851)
+2025-05-26T04:27:01.535Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:27:01.542Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:27:03.314Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:27:03.335Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:27:03.336Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:27:03.501Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:27:03.503Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1832 ms
+2025-05-26T04:27:04.382Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:27:04.415Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.879 seconds (process running for 4.923)
+2025-05-26T04:30:42.701Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:30:42.708Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:30:44.488Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:30:44.510Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:30:44.511Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:30:44.696Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:30:44.698Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1885 ms
+2025-05-26T04:30:45.572Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:30:45.642Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.787 seconds (process running for 4.712)
+2025-05-26T04:34:45.035Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:34:45.040Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:34:46.860Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:34:46.885Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:34:46.887Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:34:47.084Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:34:47.086Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1939 ms
+2025-05-26T04:34:48.145Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:34:48.189Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.037 seconds (process running for 5.014)
+2025-05-26T04:39:34.007Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:39:34.013Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:39:35.888Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:39:35.911Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:39:35.912Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:39:36.125Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:39:36.127Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1983 ms
+2025-05-26T04:39:36.977Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:39:37.026Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.905 seconds (process running for 4.871)
+2025-05-26T04:50:50.700Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:50:50.706Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:50:52.690Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:50:52.714Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:50:52.715Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:50:52.919Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:50:52.921Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2083 ms
+2025-05-26T04:50:53.892Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:50:53.932Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.185 seconds (process running for 5.181)
+2025-05-26T04:52:40.737Z  INFO 1 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-26T04:52:40.739Z  INFO 1 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-05-26T04:52:40.741Z  INFO 1 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-05-26T04:52:40.777Z  INFO 1 --- [http-nio-8080-exec-1] com.example.HelloWorldController         : Hello World endpoint was called
+2025-05-26T04:52:41.248Z  INFO 1 --- [http-nio-8080-exec-3] com.example.HelloWorldController         : Hello World endpoint was called
+2025-05-26T04:57:16.793Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T04:57:16.802Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T04:57:18.830Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T04:57:18.854Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T04:57:18.856Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T04:57:19.034Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T04:57:19.036Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2112 ms
+2025-05-26T04:57:19.920Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T04:57:19.990Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.206 seconds (process running for 5.372)
+2025-05-26T06:37:40.873Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T06:37:40.879Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T06:37:42.876Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T06:37:42.898Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T06:37:42.899Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T06:37:43.074Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T06:37:43.076Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2081 ms
+2025-05-26T06:37:43.901Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T06:37:43.948Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.995 seconds (process running for 5.176)
+2025-05-26T06:43:18.526Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T06:43:18.532Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T06:43:20.335Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T06:43:20.355Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T06:43:20.357Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T06:43:20.523Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T06:43:20.525Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1851 ms
+2025-05-26T06:43:21.362Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T06:43:21.406Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.767 seconds (process running for 4.674)
+2025-05-26T06:45:55.796Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T06:45:55.802Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T06:45:57.845Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T06:45:57.871Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T06:45:57.873Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T06:45:58.087Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T06:45:58.088Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2159 ms
+2025-05-26T06:45:59.065Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T06:45:59.105Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.328 seconds (process running for 5.298)
+2025-05-26T06:47:58.010Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T06:47:58.017Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T06:48:00.004Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T06:48:00.027Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T06:48:00.029Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T06:48:00.202Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T06:48:00.204Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2051 ms
+2025-05-26T06:48:01.095Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T06:48:01.141Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.065 seconds (process running for 5.034)
+2025-05-26T06:52:59.146Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T06:52:59.154Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T06:53:01.236Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T06:53:01.260Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T06:53:01.261Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T06:53:01.455Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T06:53:01.456Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2177 ms
+2025-05-26T06:53:02.342Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T06:53:02.377Z  INFO 1 --- [main] com.example.Application                  : Started Application in 4.341 seconds (process running for 5.393)
+2025-05-26T06:57:45.694Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T06:57:45.699Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T06:57:47.163Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T06:57:47.181Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T06:57:47.182Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T06:57:47.350Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T06:57:47.352Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1575 ms
+2025-05-26T06:57:48.038Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T06:57:48.074Z  INFO 1 --- [main] com.example.Application                  : Started Application in 3.081 seconds (process running for 3.826)
+2025-05-26T08:02:51.548Z  INFO 1 --- [main] com.example.Application                  : Starting Application v1.0.0 using Java 17.0.2 with PID 1 (/app.jar started by root in /)
+2025-05-26T08:02:51.552Z  INFO 1 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-05-26T08:02:52.886Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-05-26T08:02:52.903Z  INFO 1 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-05-26T08:02:52.904Z  INFO 1 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-05-26T08:02:53.036Z  INFO 1 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-05-26T08:02:53.037Z  INFO 1 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1413 ms
+2025-05-26T08:02:53.712Z  INFO 1 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-05-26T08:02:53.741Z  INFO 1 --- [main] com.example.Application                  : Started Application in 2.772 seconds (process running for 3.499)
