@@ -12,3 +12,44 @@
 2024-12-03T09:50:37.053+03:00  INFO 85858 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
 2024-12-03T09:50:37.070+03:00  INFO 85858 --- [http-nio-8080-exec-2] com.example.HelloWorldController         : Hello World endpoint was called
 2024-12-03T09:58:52.356+03:00  INFO 85858 --- [http-nio-8080-exec-4] com.example.HelloWorldController         : Hello World endpoint was called
+2025-09-28T16:31:55.784+03:00  INFO 27764 --- [main] com.example.Application                  : Starting Application using Java 17.0.13 with PID 27764 (E:\Spring-ELK\target\classes started by Даниил in E:\Spring-ELK)
+2025-09-28T16:31:55.789+03:00  INFO 27764 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-09-28T16:31:57.821+03:00  INFO 27764 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-09-28T16:31:57.834+03:00  INFO 27764 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-28T16:31:57.834+03:00  INFO 27764 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-09-28T16:31:58.016+03:00  INFO 27764 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-28T16:31:58.016+03:00  INFO 27764 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2131 ms
+2025-09-28T16:31:58.768+03:00  WARN 27764 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-28T16:31:58.776+03:00  INFO 27764 --- [main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-09-28T16:31:58.810+03:00  INFO 27764 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-28T16:31:58.857+03:00 ERROR 27764 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-09-28T16:40:36.216+03:00  INFO 20380 --- [main] com.example.Application                  : Starting Application using Java 17.0.13 with PID 20380 (E:\Spring-ELK\target\classes started by Даниил in E:\Spring-ELK)
+2025-09-28T16:40:36.221+03:00  INFO 20380 --- [main] com.example.Application                  : No active profile set, falling back to 1 default profile: "default"
+2025-09-28T16:40:38.009+03:00  INFO 20380 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8080 (http)
+2025-09-28T16:40:38.021+03:00  INFO 20380 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-28T16:40:38.021+03:00  INFO 20380 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.12]
+2025-09-28T16:40:38.160+03:00  INFO 20380 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-28T16:40:38.160+03:00  INFO 20380 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1834 ms
+2025-09-28T16:40:38.725+03:00  INFO 20380 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8080 (http) with context path ''
+2025-09-28T16:40:38.742+03:00  INFO 20380 --- [main] com.example.Application                  : Started Application in 3.167 seconds (process running for 3.577)
+2025-09-28T16:40:46.661+03:00  INFO 20380 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-28T16:40:46.661+03:00  INFO 20380 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-28T16:40:46.662+03:00  INFO 20380 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-28T16:40:46.684+03:00  INFO 20380 --- [http-nio-8080-exec-1] com.example.HelloWorldController         : Hello World endpoint was called
+2025-09-28T16:42:42.215+03:00  INFO 20380 --- [http-nio-8080-exec-3] com.example.HelloWorldController         : Hello World endpoint was called
+2025-09-28T16:42:51.154+03:00  INFO 20380 --- [http-nio-8080-exec-4] com.example.HelloWorldController         : Hello World endpoint was called
